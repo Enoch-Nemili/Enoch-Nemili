@@ -1,26 +1,58 @@
-### Hi, I'm Enoch 👋
+<h2>Enoch Nemili</h2>
 
-MS Computer Science @ **George Washington University** (Dec 2027). I build AI infrastructure: RAG and MCP servers, LLM serving, and the data systems underneath.
+**AI Engineer · LLM guardrails, evaluation and retrieval systems**
 
-**What I care about:** spend expensive AI compute only when it's worth it, then measure whether it actually helped.
+MS Computer Science at **George Washington University** (Dec 2027), with **3+ years of industry experience** in backend and data infrastructure. Every project below ships with tests, CI and a measured result, and most have a live demo you can try in the browser.
+
+**Working on**
+
+- **Safe LLM systems:** guardrails that catch leaked personal data, prompt-injection attacks and unsupported answers before they reach a model or a customer.
+- **Measurable retrieval and agents:** RAG and multi-agent pipelines tuned against labeled evaluations, with decision rules fixed before the run.
+- **Cost-aware AI:** cascades that call expensive models only when a cheap signal says it's worth it.
+- **Next:** a KV-cache-aware router for self-hosted LLM inference.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-enoch--nemili.github.io-111827?style=flat-square)](https://enoch-nemili.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-enoch--nemili-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enoch-nemili/)
+[![Email](https://img.shields.io/badge/Email-enoch.nemili%40gwmail.gwu.edu-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:enoch.nemili@gwmail.gwu.edu)
+
+### Featured work
 
 <p>
-  <a href="https://github.com/Enoch-Nemili/papermind"><img src="https://raw.githubusercontent.com/Enoch-Nemili/papermind/main/docs/social-preview.png" width="49%" alt="PaperMind: MCP server for research-paper RAG"></a>
-  <a href="https://github.com/Enoch-Nemili/sentryeye"><img src="https://raw.githubusercontent.com/Enoch-Nemili/sentryeye/main/docs/social-preview.png" width="49%" alt="SentryEye: budget-aware traffic-incident detection"></a>
+  <a href="https://enoch-nemili.github.io/aegis-ai/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/aegis-ai/main/docs/social-preview.png" width="49%" alt="Aegis AI: guardrails for LLM apps"></a>
+  <a href="https://enoch-nemili.github.io/papermind/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/papermind/main/docs/social-preview.png" width="49%" alt="PaperMind: MCP server for research-paper RAG"></a>
 </p>
 <p>
-  <a href="https://github.com/Enoch-Nemili/ecommerce-recsys"><img src="https://raw.githubusercontent.com/Enoch-Nemili/ecommerce-recsys/main/docs/social-preview.png" width="49%" alt="E-Commerce RecSys: clickstream to serving API"></a>
-  <a href="https://github.com/Enoch-Nemili/codeagent-ai"><img src="https://raw.githubusercontent.com/Enoch-Nemili/codeagent-ai/main/docs/social-preview.png" width="49%" alt="CodeAgent: multi-agent code review"></a>
+  <a href="https://enoch-nemili.github.io/sentryeye/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/sentryeye/main/docs/social-preview.png" width="49%" alt="SentryEye: budget-aware traffic-incident detection"></a>
+  <a href="https://enoch-nemili.github.io/ecommerce-recsys/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/ecommerce-recsys/main/docs/social-preview.png" width="49%" alt="E-Commerce RecSys: clickstream to serving API"></a>
+</p>
+<p>
+  <a href="https://enoch-nemili.github.io/codeagent-ai/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/codeagent-ai/main/docs/social-preview.png" width="49%" alt="CodeAgent: multi-agent code review"></a>
+  <a href="https://github.com/Enoch-Nemili/skillbench"><img src="https://raw.githubusercontent.com/Enoch-Nemili/skillbench/main/docs/social-preview.png" width="49%" alt="skillbench: Agent Skills that come with evidence"></a>
 </p>
 
-- **[PaperMind](https://github.com/Enoch-Nemili/papermind)**: MCP server that gives Claude hybrid search over research papers with page citations. Tuned on a labeled eval (0.841 MRR), bearer-token auth, Docker, 59 tests in CI.
-- **[SentryEye](https://github.com/Enoch-Nemili/sentryeye)**: traffic-incident detection that calls a vision-LLM on only ~0.1% of frames. Evaluated on real CCTV.
-- **[E-Commerce RecSys](https://github.com/Enoch-Nemili/ecommerce-recsys)**: Spark pipelines to a Java/ONNX serving API on real clickstream data. AUC 0.954, p95 12 ms.
-- **[CodeAgent](https://github.com/Enoch-Nemili/codeagent-ai)**: parallel LangGraph agents review GitHub PRs and merge typed findings into one report.
+| Project | Problem | Result | Try it |
+|---|---|---|---|
+| **[Aegis AI](https://github.com/Enoch-Nemili/aegis-ai)** | Keep PII, prompt attacks and made-up facts away from an LLM and its users | 6 guardrails, 83 tests at 98% coverage; found and fixed a cross-request PII leak under concurrency | [Live demo](https://enoch-nemili.github.io/aegis-ai/) |
+| **[PaperMind](https://github.com/Enoch-Nemili/papermind)** | Give AI assistants a citable research library over MCP | 0.841 MRR and 97% recall@5 on a 36-question labeled eval; 59 tests | [Live demo](https://enoch-nemili.github.io/papermind/) |
+| **[SentryEye](https://github.com/Enoch-Nemili/sentryeye)** | Detect traffic crashes from CCTV without running a vision-LLM on every frame | ~99% fewer vision-LLM calls; 81% gate recall on real accident footage | [Live demo](https://enoch-nemili.github.io/sentryeye/) |
+| **[E-Commerce RecSys](https://github.com/Enoch-Nemili/ecommerce-recsys)** | Turn 5M clickstream events into a fast recommendation API | 0.954 ranker AUC; 2 ms p50, 12 ms p95 at ~90 req/s with 0 failures | [Live demo](https://enoch-nemili.github.io/ecommerce-recsys/) |
+| **[CodeAgent](https://github.com/Enoch-Nemili/codeagent-ai)** | Review pull requests with specialist agents instead of one generic prompt | 3 parallel LangGraph agents, typed findings, de-duplicated into one report | [Live demo](https://enoch-nemili.github.io/codeagent-ai/) |
+| **[skillbench](https://github.com/Enoch-Nemili/skillbench)** | Prove that an Agent Skill actually improves an agent's work | Debugging tasks 0/6 → 6/6 with the skill; 93% routing accuracy on the hard set (baseline 37%) | [Results](https://github.com/Enoch-Nemili/skillbench/blob/main/evals/RESULTS.md) |
 
-**Currently building:** a KV-cache-aware router for self-hosted LLM inference.
+### How I work
+
+- **Measure before claiming.** Labeled evals, load tests and baselines come first; numbers in these READMEs come from real runs.
+- **Find bugs with tests, keep them fixed with tests.** Each project documents the bugs testing exposed and the regression test that guards each fix.
+- **Be honest about limits.** Known weaknesses and stand-ins are written down next to the results.
+
+### Toolbox
+
+| Area | Tools |
+|---|---|
+| LLM & agents | LangGraph, MCP, OpenAI, Gemini, Ollama, Pydantic, RAG, LLM evaluation |
+| ML | PyTorch, LightGBM, scikit-learn, YOLOv11, ONNX, FAISS |
+| Backend | Python, FastAPI, Java 17, Spring Boot, REST |
+| Data | PostgreSQL + pgvector, Redis, Elasticsearch, Kafka, Apache Spark |
+| Delivery | Docker, GitHub Actions, pytest, Prometheus, Grafana, Locust |
 
 **Open to** full-time software engineering roles in AI infrastructure, backend and ML systems.
-
-[![Email](https://img.shields.io/badge/Email-enoch.das%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:enoch.das@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-enoch--nemili-0A66C2)](https://www.linkedin.com/in/enoch-nemili/)
