@@ -29,9 +29,13 @@ MS Computer Science at **George Washington University** (Dec 2027), with **3+ ye
   <a href="https://enoch-nemili.github.io/codeagent-ai/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/codeagent-ai/main/docs/social-preview.png" width="49%" alt="CodeAgent: multi-agent code review"></a>
   <a href="https://github.com/Enoch-Nemili/skillbench"><img src="https://raw.githubusercontent.com/Enoch-Nemili/skillbench/main/docs/social-preview.png" width="49%" alt="skillbench: Agent Skills that come with evidence"></a>
 </p>
+<p>
+  <a href="https://enoch-nemili.github.io/evalforge/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/evalforge.png" width="49%" alt="EvalForge: release gates for prompts and models"></a>
+</p>
 
 | Project | Problem | Result | Try it |
 |---|---|---|---|
+| **[EvalForge](https://github.com/Enoch-Nemili/evalforge)** | Stop a prompt or model change from shipping if it makes answers worse | Gate on 28 cases: 82% → 89%, 0 critical failures; found that the 7B judge flips its pick in 45% of swapped pairs | [Live report](https://enoch-nemili.github.io/evalforge/) |
 | **[Aegis AI](https://github.com/Enoch-Nemili/aegis-ai)** | Keep PII, prompt attacks and made-up facts away from an LLM and its users | 6 guardrails, 83 tests at 98% coverage; found and fixed a cross-request PII leak under concurrency | [Live demo](https://enoch-nemili.github.io/aegis-ai/) |
 | **[PaperMind](https://github.com/Enoch-Nemili/papermind)** | Give AI assistants a citable research library over MCP | 0.841 MRR and 97% recall@5 on a 36-question labeled eval; 59 tests | [Live demo](https://enoch-nemili.github.io/papermind/) |
 | **[SentryEye](https://github.com/Enoch-Nemili/sentryeye)** | Detect traffic crashes from CCTV without running a vision-LLM on every frame | ~99% fewer vision-LLM calls; 81% gate recall on real accident footage | [Live demo](https://enoch-nemili.github.io/sentryeye/) |
