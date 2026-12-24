@@ -33,12 +33,16 @@ MS Computer Science at **George Washington University** (Dec 2027), with **3+ ye
   <a href="https://enoch-nemili.github.io/evalforge/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/evalforge.png" width="49%" alt="EvalForge: release gates for prompts and models"></a>
   <a href="https://github.com/Enoch-Nemili/llm-gateway"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/llm-gateway.png" width="49%" alt="LLM Gateway: routing, semantic cache, budgets and metrics"></a>
 </p>
+<p>
+  <a href="https://github.com/Enoch-Nemili/redteam-lab"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/redteam-lab.png" width="49%" alt="Red Team Lab: automated red-teaming of LLM guardrails"></a>
+</p>
 
 | Project | Problem | Result | Try it |
 |---|---|---|---|
 | **[LLM Gateway](https://github.com/Enoch-Nemili/llm-gateway)** | Serve many teams from one model endpoint without overspending or slowing down | Routing + semantic cache cut notional cost 50% and total time 44% with every answer still passing its fact check; 0/8 look-alike prompts wrongly cached | [Results](https://github.com/Enoch-Nemili/llm-gateway#results) |
+| **[Red Team Lab](https://github.com/Enoch-Nemili/redteam-lab)** | Find out how often attacks get past LLM guardrails, and keep fixed holes closed | 207 attacks: success fell 79% → 4% (held-out 78% → 8%), indirect injection 100% → 0%, false positives 9% → 0%; CI regression gate | [Results](https://github.com/Enoch-Nemili/redteam-lab#results) |
 | **[EvalForge](https://github.com/Enoch-Nemili/evalforge)** | Stop a prompt or model change from shipping if it makes answers worse | Gate on 28 cases: 82% → 89%, 0 critical failures; found that the 7B judge flips its pick in 45% of swapped pairs | [Live report](https://enoch-nemili.github.io/evalforge/) |
-| **[Aegis AI](https://github.com/Enoch-Nemili/aegis-ai)** | Keep PII, prompt attacks and made-up facts away from an LLM and its users | 6 guardrails, 83 tests at 98% coverage; found and fixed a cross-request PII leak under concurrency | [Live demo](https://enoch-nemili.github.io/aegis-ai/) |
+| **[Aegis AI](https://github.com/Enoch-Nemili/aegis-ai)** | Keep PII, prompt attacks and made-up facts away from an LLM and its users | 6 guardrails; fixed a cross-request PII leak under concurrency; red-teaming cut successful attacks from 79% to 4% | [Live demo](https://enoch-nemili.github.io/aegis-ai/) |
 | **[PaperMind](https://github.com/Enoch-Nemili/papermind)** | Give AI assistants a citable research library over MCP | 0.841 MRR and 97% recall@5 on a 36-question labeled eval; 59 tests | [Live demo](https://enoch-nemili.github.io/papermind/) |
 | **[SentryEye](https://github.com/Enoch-Nemili/sentryeye)** | Detect traffic crashes from CCTV without running a vision-LLM on every frame | ~99% fewer vision-LLM calls; 81% gate recall on real accident footage | [Live demo](https://enoch-nemili.github.io/sentryeye/) |
 | **[E-Commerce RecSys](https://github.com/Enoch-Nemili/ecommerce-recsys)** | Turn 5M clickstream events into a fast recommendation API | 0.954 ranker AUC; 2 ms p50, 12 ms p95 at ~90 req/s with 0 failures | [Live demo](https://enoch-nemili.github.io/ecommerce-recsys/) |
