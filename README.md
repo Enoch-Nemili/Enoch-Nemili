@@ -18,7 +18,19 @@ MS Computer Science at **George Washington University** (Dec 2027), with **3+ ye
 ### Featured work
 
 <p>
+  <a href="https://enoch-nemili.github.io/harborline-assist/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/harborline-assist.png" width="49%" alt="Harborline Assist: four projects wired into one AI platform service"></a>
+  <a href="https://enoch-nemili.github.io/dispute-agent/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/dispute-agent.png" width="49%" alt="Dispute Agent: a bank agent that can't move money alone"></a>
+</p>
+<p>
+  <a href="https://enoch-nemili.github.io/redteam-lab/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/redteam-lab.png" width="49%" alt="Red Team Lab: automated red-teaming of LLM guardrails"></a>
+  <a href="https://enoch-nemili.github.io/llm-gateway/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/llm-gateway.png" width="49%" alt="LLM Gateway: routing, semantic cache, budgets and metrics"></a>
+</p>
+<p>
+  <a href="https://enoch-nemili.github.io/evalforge/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/evalforge.png" width="49%" alt="EvalForge: release gates for prompts and models"></a>
   <a href="https://enoch-nemili.github.io/aegis-ai/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/aegis-ai/main/docs/social-preview.png" width="49%" alt="Aegis AI: guardrails for LLM apps"></a>
+</p>
+<p>
+  <a href="https://enoch-nemili.github.io/skillbench/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/skillbench/main/docs/social-preview.png" width="49%" alt="skillbench: Agent Skills that come with evidence"></a>
   <a href="https://enoch-nemili.github.io/papermind/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/papermind/main/docs/social-preview.png" width="49%" alt="PaperMind: MCP server for research-paper RAG"></a>
 </p>
 <p>
@@ -27,19 +39,11 @@ MS Computer Science at **George Washington University** (Dec 2027), with **3+ ye
 </p>
 <p>
   <a href="https://enoch-nemili.github.io/codeagent-ai/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/codeagent-ai/main/docs/social-preview.png" width="49%" alt="CodeAgent: multi-agent code review"></a>
-  <a href="https://github.com/Enoch-Nemili/skillbench"><img src="https://raw.githubusercontent.com/Enoch-Nemili/skillbench/main/docs/social-preview.png" width="49%" alt="skillbench: Agent Skills that come with evidence"></a>
-</p>
-<p>
-  <a href="https://enoch-nemili.github.io/evalforge/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/evalforge.png" width="49%" alt="EvalForge: release gates for prompts and models"></a>
-  <a href="https://github.com/Enoch-Nemili/llm-gateway"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/llm-gateway.png" width="49%" alt="LLM Gateway: routing, semantic cache, budgets and metrics"></a>
-</p>
-<p>
-  <a href="https://github.com/Enoch-Nemili/redteam-lab"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/redteam-lab.png" width="49%" alt="Red Team Lab: automated red-teaming of LLM guardrails"></a>
-  <a href="https://github.com/Enoch-Nemili/dispute-agent"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/dispute-agent.png" width="49%" alt="Dispute Agent: a bank agent that can't move money alone"></a>
 </p>
 
 | Project | Problem | Result | Try it |
 |---|---|---|---|
+| **[Harborline Assist](https://github.com/Enoch-Nemili/harborline-assist)** | Run an AI agent as a platform service: guarded, metered, human-approved and release-gated | Same 34 conversations with and without the platform: customer personal data reaching the model 4 → 0; only the poisoned memo removed from tool results (6/6); task success 62% → 68%, no regressions | [Website](https://enoch-nemili.github.io/harborline-assist/) |
 | **[LLM Gateway](https://github.com/Enoch-Nemili/llm-gateway)** | Serve many teams from one model endpoint without overspending or slowing down | Routing + semantic cache cut notional cost 50% and total time 44% with every answer still passing its fact check; 0/8 look-alike prompts wrongly cached | [Website](https://enoch-nemili.github.io/llm-gateway/) |
 | **[Dispute Agent](https://github.com/Enoch-Nemili/dispute-agent)** | Let an AI agent handle card disputes without ever moving money on its own | 0/240 conversations moved money without a human; task success 33% (do-nothing) → 70%; wrong-charge disputes 8 → 0 | [Website](https://enoch-nemili.github.io/dispute-agent/) |
 | **[Red Team Lab](https://github.com/Enoch-Nemili/redteam-lab)** | Find out how often attacks get past LLM guardrails, and keep fixed holes closed | 207 attacks: success fell 79% → 4% (held-out 78% → 8%), indirect injection 100% → 0%, false positives 9% → 0%; CI regression gate | [Website](https://enoch-nemili.github.io/redteam-lab/) |
