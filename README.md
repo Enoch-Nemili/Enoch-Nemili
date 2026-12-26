@@ -19,14 +19,14 @@ MS Computer Science at **George Washington University** (Dec 2027), with **3+ ye
 
 <p>
   <a href="https://enoch-nemili.github.io/harborline-assist/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/harborline-assist.png" width="49%" alt="Harborline Assist: four projects wired into one AI platform service"></a>
-  <a href="https://enoch-nemili.github.io/dispute-agent/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/dispute-agent.png" width="49%" alt="Dispute Agent: a bank agent that can't move money alone"></a>
+  <a href="https://enoch-nemili.github.io/dispute-agent/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/dispute-agent.png?v=2" width="49%" alt="Dispute Agent: a bank agent that can't move money alone"></a>
 </p>
 <p>
-  <a href="https://enoch-nemili.github.io/redteam-lab/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/redteam-lab.png" width="49%" alt="Red Team Lab: automated red-teaming of LLM guardrails"></a>
-  <a href="https://enoch-nemili.github.io/llm-gateway/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/llm-gateway.png" width="49%" alt="LLM Gateway: routing, semantic cache, budgets and metrics"></a>
+  <a href="https://enoch-nemili.github.io/redteam-lab/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/redteam-lab.png?v=2" width="49%" alt="Red Team Lab: automated red-teaming of LLM guardrails"></a>
+  <a href="https://enoch-nemili.github.io/llm-gateway/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/llm-gateway.png?v=2" width="49%" alt="LLM Gateway: routing, semantic cache, budgets and metrics"></a>
 </p>
 <p>
-  <a href="https://enoch-nemili.github.io/evalforge/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/evalforge.png" width="49%" alt="EvalForge: release gates for prompts and models"></a>
+  <a href="https://enoch-nemili.github.io/evalforge/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/evalforge.png?v=2" width="49%" alt="EvalForge: release gates for prompts and models"></a>
   <a href="https://enoch-nemili.github.io/aegis-ai/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/aegis-ai/main/docs/social-preview.png" width="49%" alt="Aegis AI: guardrails for LLM apps"></a>
 </p>
 <p>
