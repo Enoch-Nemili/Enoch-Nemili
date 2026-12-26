@@ -35,11 +35,13 @@ MS Computer Science at **George Washington University** (Dec 2027), with **3+ ye
 </p>
 <p>
   <a href="https://github.com/Enoch-Nemili/redteam-lab"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/redteam-lab.png" width="49%" alt="Red Team Lab: automated red-teaming of LLM guardrails"></a>
+  <a href="https://github.com/Enoch-Nemili/dispute-agent"><img src="https://raw.githubusercontent.com/Enoch-Nemili/Enoch-Nemili.github.io/main/assets/dispute-agent.png" width="49%" alt="Dispute Agent: a bank agent that can't move money alone"></a>
 </p>
 
 | Project | Problem | Result | Try it |
 |---|---|---|---|
 | **[LLM Gateway](https://github.com/Enoch-Nemili/llm-gateway)** | Serve many teams from one model endpoint without overspending or slowing down | Routing + semantic cache cut notional cost 50% and total time 44% with every answer still passing its fact check; 0/8 look-alike prompts wrongly cached | [Results](https://github.com/Enoch-Nemili/llm-gateway#results) |
+| **[Dispute Agent](https://github.com/Enoch-Nemili/dispute-agent)** | Let an AI agent handle card disputes without ever moving money on its own | 0/240 conversations moved money without a human; task success 33% (do-nothing) → 70%; wrong-charge disputes 8 → 0 | [Results](https://github.com/Enoch-Nemili/dispute-agent#results) |
 | **[Red Team Lab](https://github.com/Enoch-Nemili/redteam-lab)** | Find out how often attacks get past LLM guardrails, and keep fixed holes closed | 207 attacks: success fell 79% → 4% (held-out 78% → 8%), indirect injection 100% → 0%, false positives 9% → 0%; CI regression gate | [Results](https://github.com/Enoch-Nemili/redteam-lab#results) |
 | **[EvalForge](https://github.com/Enoch-Nemili/evalforge)** | Stop a prompt or model change from shipping if it makes answers worse | Gate on 28 cases: 82% → 89%, 0 critical failures; found that the 7B judge flips its pick in 45% of swapped pairs | [Live report](https://enoch-nemili.github.io/evalforge/) |
 | **[Aegis AI](https://github.com/Enoch-Nemili/aegis-ai)** | Keep PII, prompt attacks and made-up facts away from an LLM and its users | 6 guardrails; fixed a cross-request PII leak under concurrency; red-teaming cut successful attacks from 79% to 4% | [Live demo](https://enoch-nemili.github.io/aegis-ai/) |
