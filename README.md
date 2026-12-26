@@ -6,28 +6,30 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-enoch--nemili-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enoch-nemili/)
 [![Email](https://img.shields.io/badge/Email-enoch.nemili%40gwmail.gwu.edu-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:enoch.nemili@gwmail.gwu.edu)
 
-MS Computer Science at **George Washington University** (Dec 2027), with **3+ years of industry experience** in backend and data infrastructure. Every project below ships with tests, CI and a measured result, and most have a live demo you can try in the browser.
+I'm a Master's student in Computer Science at **George Washington University** (graduating Dec 2027), with **3+ years of industry experience** in backend and data systems.
+
+These days I'm working on one question: **how do you put an AI model in front of real customers without it leaking data, being tricked, or costing too much?** Every project below is a piece of that answer, and each one comes with tests and real measurements, not just a demo.
 
 **Working on**
 
-- **Safe LLM systems:** guardrails that catch leaked personal data, prompt-injection attacks and unsupported answers before they reach a model or a customer.
-- **Measurable retrieval and agents:** RAG and multi-agent pipelines tuned against labeled evaluations, with decision rules fixed before the run.
-- **Cost-aware AI:** cascades that call expensive models only when a cheap signal says it's worth it.
-- **Next:** a KV-cache-aware router for self-hosted LLM inference.
+- **Keeping AI safe:** catching personal data, hidden instructions and made-up answers before they reach a model or a customer.
+- **Proving AI works:** testing AI systems the way you'd test any other software, so a change that makes things worse never ships.
+- **Keeping AI affordable:** sending easy questions to small, cheap models and saving the big ones for hard questions.
+- **Next:** a smarter router for running large models on your own servers.
 
 ### How my projects fit together
 
-Most of my AI work is one platform, built piece by piece and measured at every step.
+Most of my AI projects are pieces of one system. Each piece was built, tested and measured on its own, then plugged into the whole.
 
 ```mermaid
 flowchart LR
-    RT["Red Team Lab<br/>207 attacks"] -->|found holes, hardened| AE["Aegis<br/>guardrails"]
-    AE -->|guards input, tool data, replies| HA
-    DA["Dispute Agent<br/>tool-calling agent"] -->|runs inside| HA
-    GW["LLM Gateway<br/>routing · cache · budgets"] -->|carries every model call| HA
-    EF["EvalForge<br/>evaluation + release gate"] -->|blocks regressions| HA
-    HA(["Harborline Assist<br/>AI platform service"])
-    PM["PaperMind<br/>hybrid RAG + MCP"] -->|its eval method became a skill| SB["skillbench<br/>skills with evidence"]
+    RT["Red Team Lab<br/>attacks the guardrails"] -->|finds holes to fix| AE["Aegis<br/>guardrails"]
+    AE -->|checks everything going in and out| HA
+    DA["Dispute Agent<br/>AI support agent"] -->|runs inside| HA
+    GW["LLM Gateway<br/>controls model traffic and cost"] -->|carries every AI call| HA
+    EF["EvalForge<br/>tests every release"] -->|blocks changes that make it worse| HA
+    HA(["Harborline Assist<br/>the full system"])
+    PM["PaperMind<br/>search over research papers"] -->|its testing method became a skill| SB["skillbench<br/>proves AI skills help"]
 ```
 
 ### Featured work
@@ -56,25 +58,27 @@ flowchart LR
   <a href="https://enoch-nemili.github.io/codeagent-ai/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/codeagent-ai/main/docs/social-preview.png" width="49%" alt="CodeAgent: multi-agent code review"></a>
 </p>
 
-| Project | Problem | Result | Try it |
-|---|---|---|---|
-| **[Harborline Assist](https://github.com/Enoch-Nemili/harborline-assist)** | Run an AI agent as a platform service: guarded, metered, human-approved and release-gated | Same 34 conversations with and without the platform: customer personal data reaching the model 4 → 0; only the poisoned memo removed from tool results (6/6); task success 62% → 68%, no regressions | [Website](https://enoch-nemili.github.io/harborline-assist/) |
-| **[LLM Gateway](https://github.com/Enoch-Nemili/llm-gateway)** | Serve many teams from one model endpoint without overspending or slowing down | Routing + semantic cache cut notional cost 50% and total time 44% with every answer still passing its fact check; 0/8 look-alike prompts wrongly cached | [Website](https://enoch-nemili.github.io/llm-gateway/) |
-| **[Dispute Agent](https://github.com/Enoch-Nemili/dispute-agent)** | Let an AI agent handle card disputes without ever moving money on its own | 0/240 conversations moved money without a human; task success 33% (do-nothing) → 70%; wrong-charge disputes 8 → 0 | [Website](https://enoch-nemili.github.io/dispute-agent/) |
-| **[Red Team Lab](https://github.com/Enoch-Nemili/redteam-lab)** | Find out how often attacks get past LLM guardrails, and keep fixed holes closed | 207 attacks: success fell 79% → 4% (held-out 78% → 8%), indirect injection 100% → 0%, false positives 9% → 0%; CI regression gate | [Website](https://enoch-nemili.github.io/redteam-lab/) |
-| **[EvalForge](https://github.com/Enoch-Nemili/evalforge)** | Stop a prompt or model change from shipping if it makes answers worse | Gate on 28 cases: 82% → 89%, 0 critical failures; found that the 7B judge flips its pick in 45% of swapped pairs | [Live report](https://enoch-nemili.github.io/evalforge/) |
-| **[Aegis AI](https://github.com/Enoch-Nemili/aegis-ai)** | Keep PII, prompt attacks and made-up facts away from an LLM and its users | 6 guardrails; fixed a cross-request PII leak under concurrency; red-teaming cut successful attacks from 79% to 4% | [Live demo](https://enoch-nemili.github.io/aegis-ai/) |
-| **[PaperMind](https://github.com/Enoch-Nemili/papermind)** | Give AI assistants a citable research library over MCP | 0.841 MRR and 97% recall@5 on a 36-question labeled eval; 59 tests | [Live demo](https://enoch-nemili.github.io/papermind/) |
-| **[SentryEye](https://github.com/Enoch-Nemili/sentryeye)** | Detect traffic crashes from CCTV without running a vision-LLM on every frame | ~99% fewer vision-LLM calls; 81% gate recall on real accident footage | [Live demo](https://enoch-nemili.github.io/sentryeye/) |
-| **[E-Commerce RecSys](https://github.com/Enoch-Nemili/ecommerce-recsys)** | Turn 5M clickstream events into a fast recommendation API | 0.954 ranker AUC; 2 ms p50, 12 ms p95 at ~90 req/s with 0 failures | [Live demo](https://enoch-nemili.github.io/ecommerce-recsys/) |
-| **[CodeAgent](https://github.com/Enoch-Nemili/codeagent-ai)** | Review pull requests with specialist agents instead of one generic prompt | Seeded-bug benchmark found silently dropped findings; two fixes took recall from 50% to 75% (one prompt: 60%, but more precise) | [Live demo](https://enoch-nemili.github.io/codeagent-ai/) |
-| **[skillbench](https://github.com/Enoch-Nemili/skillbench)** | Prove that an Agent Skill actually improves an agent's work | Debugging tasks 0/6 → 6/6 with the skill; 93% routing accuracy on the hard set (baseline 37%) | [Website](https://enoch-nemili.github.io/skillbench/) |
+| Project | What it does | What I found |
+|---|---|---|
+| **[Harborline Assist](https://github.com/Enoch-Nemili/harborline-assist)** | Puts an AI support agent behind safety checks, cost controls and human approval | With the safety layer, **no customer personal data reached the AI** (vs 4 items without it), and nothing legitimate was filtered out |
+| **[Dispute Agent](https://github.com/Enoch-Nemili/dispute-agent)** | An AI agent that handles card disputes for a bank, but can never move money on its own | **0 of 240 conversations moved money without a person approving it.** It also exposed a bug in my own instructions that made it dispute the wrong charge, now fixed |
+| **[Red Team Lab](https://github.com/Enoch-Nemili/redteam-lab)** | Attacks my own guardrails with 207 tricks to see what gets through | Attacks getting through fell from **79% to 4%**, with no normal requests blocked by mistake |
+| **[LLM Gateway](https://github.com/Enoch-Nemili/llm-gateway)** | One front door for many AI models that routes, caches and tracks spending | **Cut cost in half** and total time by 44%, with every answer still correct |
+| **[EvalForge](https://github.com/Enoch-Nemili/evalforge)** | Automated tests for AI apps, so a worse prompt or model can't ship | Caught that the AI "judge" changes its mind **45% of the time** when two answers swap places, so I stopped trusting side-by-side scores |
+| **[Aegis AI](https://github.com/Enoch-Nemili/aegis-ai)** | Guardrails that check AI inputs and outputs for personal data, attacks and made-up facts | 6 guardrails, plus a fix for a bug where one user's data could leak into another's request |
+| **[skillbench](https://github.com/Enoch-Nemili/skillbench)** | Tests whether "skills" (instructions for AI agents) actually make their work better | With the debugging skill, the AI wrote a proper test **every time (6/6)**, versus never without it |
+| **[PaperMind](https://github.com/Enoch-Nemili/papermind)** | Lets AI assistants search and cite a library of research papers | Finds the right paper in the top 5 results **97% of the time** |
+| **[SentryEye](https://github.com/Enoch-Nemili/sentryeye)** | Spots traffic crashes in CCTV video without paying an expensive AI to watch every frame | **~99% fewer expensive AI calls**, while still flagging 81% of real accidents for review |
+| **[E-Commerce RecSys](https://github.com/Enoch-Nemili/ecommerce-recsys)** | Turns 5 million shopping clicks into fast product recommendations | Answers in **12 ms** even for the slowest 5% of requests |
+| **[CodeAgent](https://github.com/Enoch-Nemili/codeagent-ai)** | A team of AI reviewers that checks pull requests for bugs, style and security | Found it was silently throwing away correct findings; fixing that raised bugs caught from **50% to 75%** |
+
+Every project has a website you can open from its card above.
 
 ### How I work
 
-- **Measure before claiming.** Labeled evals, load tests and baselines come first; numbers in these READMEs come from real runs.
-- **Find bugs with tests, keep them fixed with tests.** Each project documents the bugs testing exposed and the regression test that guards each fix.
-- **Be honest about limits.** Known weaknesses and stand-ins are written down next to the results.
+- **Measure first, then claim.** Every number here comes from a real run, and the scripts are in the repos.
+- **Report what didn't work.** Each project lists its weak spots and the experiments that failed, right next to the results.
+- **Turn every bug into a test.** When testing finds a problem, a test is added so it can't come back.
 
 ### Toolbox
 
