@@ -2,6 +2,10 @@
 
 **AI Engineer · LLM guardrails, evaluation and retrieval systems**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-enoch--nemili.github.io-111827?style=flat-square)](https://enoch-nemili.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-enoch--nemili-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enoch-nemili/)
+[![Email](https://img.shields.io/badge/Email-enoch.nemili%40gwmail.gwu.edu-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:enoch.nemili@gwmail.gwu.edu)
+
 MS Computer Science at **George Washington University** (Dec 2027), with **3+ years of industry experience** in backend and data infrastructure. Every project below ships with tests, CI and a measured result, and most have a live demo you can try in the browser.
 
 **Working on**
@@ -10,10 +14,6 @@ MS Computer Science at **George Washington University** (Dec 2027), with **3+ ye
 - **Measurable retrieval and agents:** RAG and multi-agent pipelines tuned against labeled evaluations, with decision rules fixed before the run.
 - **Cost-aware AI:** cascades that call expensive models only when a cheap signal says it's worth it.
 - **Next:** a KV-cache-aware router for self-hosted LLM inference.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-enoch--nemili.github.io-111827?style=flat-square)](https://enoch-nemili.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-enoch--nemili-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enoch-nemili/)
-[![Email](https://img.shields.io/badge/Email-enoch.nemili%40gwmail.gwu.edu-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:enoch.nemili@gwmail.gwu.edu)
 
 ### Featured work
 
