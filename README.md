@@ -21,4 +21,4 @@ I'm a Master's student in Computer Science at **George Washington University** w
   <a href="https://enoch-nemili.github.io/aegis-ai/"><img src="https://raw.githubusercontent.com/Enoch-Nemili/aegis-ai/main/docs/social-preview.png" width="49%" alt="Aegis AI: guardrails for LLM apps"></a>
 </p>
 
-**[See all 11 projects, results and experience on my portfolio →](https://enoch-nemili.github.io/)**
+**[See all 12 projects, results and experience on my portfolio →](https://enoch-nemili.github.io/)**
