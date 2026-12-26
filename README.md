@@ -15,6 +15,21 @@ MS Computer Science at **George Washington University** (Dec 2027), with **3+ ye
 - **Cost-aware AI:** cascades that call expensive models only when a cheap signal says it's worth it.
 - **Next:** a KV-cache-aware router for self-hosted LLM inference.
 
+### How my projects fit together
+
+Most of my AI work is one platform, built piece by piece and measured at every step.
+
+```mermaid
+flowchart LR
+    RT["Red Team Lab<br/>207 attacks"] -->|found holes, hardened| AE["Aegis<br/>guardrails"]
+    AE -->|guards input, tool data, replies| HA
+    DA["Dispute Agent<br/>tool-calling agent"] -->|runs inside| HA
+    GW["LLM Gateway<br/>routing · cache · budgets"] -->|carries every model call| HA
+    EF["EvalForge<br/>evaluation + release gate"] -->|blocks regressions| HA
+    HA(["Harborline Assist<br/>AI platform service"])
+    PM["PaperMind<br/>hybrid RAG + MCP"] -->|its eval method became a skill| SB["skillbench<br/>skills with evidence"]
+```
+
 ### Featured work
 
 <p>
